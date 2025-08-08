@@ -1,0 +1,106 @@
+body{
+        background-size: 100%;
+        background-image: url("ffty.jpg");
+        background-repeat: no-repeat;
+        width:100%;
+       background-attachment:fixed;
+     }
+     li{margin-right: 15%;
+        margin-left: 16%;
+       
+        background-color: rgb(169, 56, 56);
+        border-radius: 50px;
+        width: 15%;
+        height: 35px;
+        padding-top: 7px;
+        text-align: center;
+        box-shadow: 5px 5px 5px dimgray;
+            
+      transition: 0.7s ease;
+     }
+     li:hover{
+  
+      
+   
+    transform: scale(1.1);
+     } 
+     
+     
+     
+     button{color: antiquewhite;
+      background-color: brown;
+border-radius: 50px;
+border-style: none;
+width: 15%;
+        height: 35px;
+        font-weight: 600;
+        box-shadow: 5px 5px 5px dimgray;
+    }
+
+     div ul{
+      list-style-type: none;
+      display: flex;
+
+     }
+     a{
+      font-size: 17px;
+      font-weight: 600;
+      color:  antiquewhite;
+      text-decoration: none;
+     }
+     .l{
+      color: antiquewhite;
+      background-color: brown;
+      box-shadow: 5px 5px 5px dimgray;
+      border-radius: 50px;
+      width: 15%;
+        height: 35px;
+        margin-left: 42.5%;
+        margin-right:25% ;
+        padding-top: 7px;
+   }
+   
+      
+      
+     .d{margin-left: 25%;
+         width: 50%;
+         height: 35px;
+         background-color: brown;
+        border-radius: 50px;
+         align-items: center;
+        color: antiquewhite;
+        text-align: center;
+        text-shadow: -1px -1px 8px rgb(0, 0, 0);
+        padding-top: 5px;
+        box-shadow: 5px 5px 5px dimgray;
+      } 
+      .hr{
+      width: 50%;
+      color: brown;
+      align-items: center;
+      background-color: brown;
+     }
+     div{
+      justify-content: space-between;
+        align-items: center;
+        color: brown;
+        text-align: center;
+        text-shadow: 12ex;
+        display: inline;
+     }
+     section{ margin-left: 25%;
+
+width: 50%;
+   height: 1200px;
+   background-color: antiquewhite;
+  border-radius: 50px;
+   align-items: center;
+  color: brown;
+  text-align: center;
+  box-shadow: 10px 10px 5px dimgray;
+  transition: 0.7s ease;
+
+}
+section:hover{
+transform: scale(1.1);
+}
